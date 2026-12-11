@@ -1,3 +1,5 @@
+import giziKuImage from '../assets/images/giziku.webp';
+import jelajahTobaImage from '../assets/images/jelajahtoba.webp';
 import pawcareImage from '../assets/images/pawcare.webp';
 
 // To add a project, append an object to this array.
@@ -28,12 +30,12 @@ export const projects = [
     subtitle: 'Batak Toba Cultural Platform · GEMASTIK XIX · UI/UX Designer',
     description:
       'Designed the end-to-end mobile experience — user flow, wireframes, and a high-fidelity interactive prototype — for a cultural tourism platform, plus a unified Batak Toba design system with clear typography and intuitive navigation.',
-    image: null,
+    image: jelajahTobaImage,
     technologies: ['Figma', 'User Flow', 'Wireframing', 'Prototyping', 'Design System'],
     category: 'UI/UX Design',
     github: '',
     demo: '',
-    featured: false,
+    featured: true,
     status: '2026',
   },
   {
@@ -42,12 +44,12 @@ export const projects = [
     subtitle: 'Digital Nutritional Label Scanner · SEVENT X · UI/UX Designer',
     description:
       'Designed the UI/UX architecture of a health mobile app that deciphers packaged-food nutrition labels, using user journey mapping and a clear visual hierarchy to simplify complex nutritional metrics.',
-    image: null,
+    image: giziKuImage,
     technologies: ['Figma', 'User Journey', 'Information Hierarchy', 'Mobile UI'],
     category: 'UI/UX Design',
     github: '',
     demo: '',
-    featured: false,
+    featured: true,
     status: '2026',
   },
   {
