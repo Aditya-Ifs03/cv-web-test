@@ -11,8 +11,8 @@ export default function Skills() {
       <Reveal>
         <SectionTitle
           eyebrow="02 — Skills"
-          title="Technologies I work with"
-          description="A toolkit built through coursework, personal projects, and a lot of reading documentation."
+          title="Skills & tools"
+          description="The design and development toolkit I use to go from user research to working interfaces."
           id="skills-title"
         />
       </Reveal>
