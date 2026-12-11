@@ -52,32 +52,4 @@ export const projects = [
     featured: true,
     status: '2026',
   },
-  {
-    id: 'gdrive-usability',
-    title: 'Google Drive Usability Evaluation',
-    subtitle: 'Human-Computer Interaction Course · UX Researcher & Evaluator',
-    description:
-      "Ran usability testing and heuristic evaluation of Google Drive based on Nielsen's five usability quality attributes with 52 survey respondents, then presented redesign recommendations from quantitative and qualitative findings.",
-    image: null,
-    technologies: ['Usability Testing', 'Heuristic Evaluation', 'Survey', 'UX Research'],
-    category: 'UX Research',
-    github: '',
-    demo: '',
-    featured: false,
-    status: '2026',
-  },
-  {
-    id: 'delcom-apps',
-    title: 'Delcom Cash Flow & Lost-and-Found',
-    subtitle: 'Web Applications · UI/UX & Frontend Developer',
-    description:
-      'Designed responsive interfaces in Figma and built them as interactive web pages, keeping the transition from UX prototype to frontend code seamless.',
-    image: null,
-    technologies: ['Figma', 'React', 'Next.js', 'Tailwind CSS'],
-    category: 'Web Development',
-    github: '',
-    demo: '',
-    featured: false,
-    status: '2025 — 2026',
-  },
 ];
